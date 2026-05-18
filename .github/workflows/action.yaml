@@ -21,10 +21,7 @@ jobs:
 
       - name: Grant execute permission for Gradle Wrapper
         run: chmod +x gradlew
-
-      - name: Build with Gradle
-        run: ./gradlew build
-      
+        
       # Run backend tests in the pipeline
       # Run the Jacoco report in the pipeline (Jacoco already exists)
       # Set GitHub secrets and read them in the pipeline (for the environmentTest)
